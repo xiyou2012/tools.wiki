@@ -6,6 +6,7 @@ pre-engineer prapare
 
 
 !---mangement port config
+!--cisco4331
 interface GigabitEthernet0
  description OOB mgmt
  vrf forwarding Mgmt-intf
